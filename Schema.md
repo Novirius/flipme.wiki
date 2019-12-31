@@ -9,8 +9,8 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-1. Index on :username, :email, and :session_token
-2. Uniqueness on :username, email, session_token
+* Index on :username, :email, and :session_token
+* Uniqueness on :username, email, session_token
 
 # Sets
 | Column Name| Data Type| Details|
@@ -21,8 +21,8 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-1. Index on :author_id
-2. author_id references Users
+* Index on :author_id
+* author_id references Users
 
 # Card
 | Column Name| Data Type| Details|
@@ -35,11 +35,11 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-1. Index on :set_id, :author_id
-2. author_id references Users
-3. set_id references Sets
+* Index on :set_id, :author_id
+* author_id references Users
+* set_id references Sets
 
-#Reviews
+# Reviews
 | Column Name| Data Type| Details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
