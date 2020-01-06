@@ -1,4 +1,18 @@
-```
+## Frontend Routes
+* ```Root```
+  * ```App```
+    * ```TopNavBar```
+    * (Component)
+    * ```Footer```
+
+Components to render between NavBar and Footer
+
+* ```/```
+  * ```Splash``` or ```Redirect to /latest```
+* ```/latest```
+  *```Redirect to Splash``` or ```RecentIndex```
+  *```LeftNavBar```
+* ```
 1. /
    a. Splash
    b. Redirect latest(If logged in)
