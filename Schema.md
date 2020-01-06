@@ -1,5 +1,5 @@
 # users
-| Column Name| Data Type| Details|
+| column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
 |username|string|not null, indexed, unique|
@@ -13,7 +13,7 @@
 * Uniqueness on :username, email, session_token
 
 # folders
-| Column Name| Data Type| Details|
+| column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
 |title|string|not null|
@@ -25,7 +25,7 @@
 * author_id references Users
 
 # sets
-| Column Name| Data Type| Details|
+| column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
 |title|string|not null|
@@ -37,7 +37,7 @@
 * author_id references Users
 
 # cards
-| Column Name| Data Type| Details|
+| column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
 |front|string|not null|
@@ -52,7 +52,7 @@
 * set_id references Sets
 
 # reviews
-| Column Name| Data Type| Details|
+| column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
 |rating|integer|not null|
@@ -65,7 +65,7 @@
 2. set_id references Sets
 
 # sets_joins_folders
-| Column Name| Data Type| Details|
+| column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
 |set_id|Integer|not null, foreign_key|
