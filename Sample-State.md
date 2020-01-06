@@ -26,6 +26,7 @@
             card: 1
             display: front
         }
+        errors: []
     }
     session: {
         currentUser: {
