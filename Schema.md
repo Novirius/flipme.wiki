@@ -1,4 +1,4 @@
-# Users
+# users
 | Column Name| Data Type| Details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
@@ -12,7 +12,7 @@
 * Index on :username, :email, and :session_token
 * Uniqueness on :username, email, session_token
 
-# Folders
+# folders
 | Column Name| Data Type| Details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
@@ -24,7 +24,7 @@
 * Index on :author_id
 * author_id references Users
 
-# Sets
+# sets
 | Column Name| Data Type| Details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
@@ -36,7 +36,7 @@
 * Index on :author_id
 * author_id references Users
 
-# Card
+# cards
 | Column Name| Data Type| Details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
@@ -51,7 +51,7 @@
 * author_id references Users
 * set_id references Sets
 
-# Reviews
+# reviews
 | Column Name| Data Type| Details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
@@ -64,7 +64,7 @@
 1. user_id references Users
 2. set_id references Sets
 
-# Set_Folders_Joins
+# sets_joins_folders
 | Column Name| Data Type| Details|
 | ------------- |:-------------:| -----:|
 |id|Integer| not null, primary key|
