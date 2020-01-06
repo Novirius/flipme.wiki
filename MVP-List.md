@@ -3,8 +3,6 @@ FlipMe is a quizlet clone. It is a flashcard application that allows users to cr
 1. ## Hosting on Heroku (1 Day?)
 2. ## Account creation and login
 * Users can sign up, sign in, and log out
-* Users can view up to nine cards without logging in
-* Users cannot review cards unless logged in
 * Users redirect to latest if logged in. Redirect to splash if logged out.
 * Users have a profile picture
 * Users can update account information
