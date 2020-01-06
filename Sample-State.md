@@ -20,13 +20,8 @@
         }
 
     }
-    ui: {
-        currentView: {
-            set: 1
-            card: 1
-            display: front
-        }
-        errors: []
+    errors: {
+        session: []
     }
     session: {
         currentUser: {
