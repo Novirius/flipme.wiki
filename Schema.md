@@ -12,6 +12,18 @@
 * Index on :username, :email, and :session_token
 * Uniqueness on :username, email, session_token
 
+# Folders
+| Column Name| Data Type| Details|
+| ------------- |:-------------:| -----:|
+|id|Integer| not null, primary key|
+|title|string|not null|
+|author_id|integer|not null, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* Index on :author_id
+* author_id references Users
+
 # Sets
 | Column Name| Data Type| Details|
 | ------------- |:-------------:| -----:|
@@ -51,3 +63,10 @@
 
 1. user_id references Users
 2. set_id references Sets
+
+# Set_Folders_Joins
+| Column Name| Data Type| Details|
+| ------------- |:-------------:| -----:|
+|id|Integer| not null, primary key|
+|set_id|Integer|not null, foreign_key|
+|folder_id|Integer|not null, foreign_key|
