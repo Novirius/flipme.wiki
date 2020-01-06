@@ -1,11 +1,11 @@
 FlipMe is a quizlet clone. It is a flashcard application that allows users to create and share flashcard sets. Flashcard sets can be viewed and liked by other users.
 
 1. ## Hosting on Heroku (1 Day?)
-2. ## Account creation and login
+2. ## User Auth
 * Users can sign up, sign in, and log out
-* Users redirect to latest if logged in. Redirect to splash if logged out.
 * Users have a profile picture
 * Users can update account information
+* User cannot create cards unless logged in
 
 3. ## Folders (2 Days?)
 * Logged in users can create folders
@@ -34,11 +34,14 @@ FlipMe is a quizlet clone. It is a flashcard application that allows users to cr
 * Dashboard nav bar on left side shows Folders as well + number of sets/folders
 * Folder shows latest 3 folders
 
-7. ## Search cards (2 Days?)
+7. Production README
+
+8. ## Browse cards (1 Day?)
+* User can look through categories
+* Clicking on a category shows all sets in that category\
+
+Bonus. ## Search cards (2 Days?)
 * Users can search cards by name
 * Left navigation lets you pick whether to search by user or by set name
 * Search result shows sets with four sample cards
 
-8. ## Browse cards (1 Day?)
-* User can look through categories
-* Clicking on a category shows all sets in that category
