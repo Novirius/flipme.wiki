@@ -17,27 +17,27 @@
    b. Card index by time since used
    c. Filter box
    d. Sort box
-5. /:set_id/:set_title
+5. /:setId/:setTitle
    a. Left study Nav bar
    b. Card Component
    c. Left/Right button component
    d. Edit/Copy/Forward/Info component
-6. /:set_id/:set_title-flash-cards/
+6. /:setId/:setTitleFlashCards/
    a. Left study Nav bar
    b. Card Component
    c. Left/Right button component
    d. Edit/Copy/Forward/Info component
-7. /:set_id/:set_title-flash-cards/?new
+7. /:setId/:setTitleFlashCards/?new
    a. Form asking whether to share or not
-8. /:set_id/learn
+8. /:setId/learn
    a. Left Learn Nav
    b. Card
    c. Answer boxes
-9. /:set_id/write
+9. /:setId/write
    a. Left write Tracker
    b. Card
    c. Answer input form
-10. /:set_id/edit
+10. /:setId/edit
    a. sign up/in form (if logged out)
    b. Title component
    c. diagram component
