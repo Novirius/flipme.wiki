@@ -1,34 +1,32 @@
 ## HTML
 * GET /StaticPagesController#root
 
-### API Endpoints
-* users
-* POST /api/users - Sign up
+## API Endpoints
+### ```users```
+* ```GET /api/user/:id``` - Returns a user
+* ```POST /api/users``` - Sign up
+### ```session```
+* ```POST /api/session``` - log in
+* ```DELETE /api/session``` - log out
+### ```folders```
+* ```GET /api/folders``` - Returns all folders
+* ```GET /api/folders/:id``` - Shows a folder
+* ```POST /api/folders``` - Create folder
+* ```PATCH /api/folders/:id``` - Edit a folder
+* ```DELETE /api/folders/:id``` - Delete a folder
+### ```sets```
+* ```GET /api/sets```- Shows all sets
+* ```GET /api/sets/:id``` - Shows a set
+* ```POST /api/sets```- Create set
+* ```PATCH /api/sets/:id``` - Edit a set
+* ```DELETE /api/sets/:id``` - Delete a set
 
-## session
-* POST /api/session - log in
-* DELETE /api/session - log out
-
-## Folders
-* GET /api/folders- Shows folders
-* GET /api/folders/:id - Shows a folder
-* POST /api/folders- Create folder
-* PATCH /api/folders/:id - Edit a folder
-* DELETE /api/folders/:id - Delete a folder
-
-## Sets
-* GET /api/sets- Shows sets
-* GET /api/sets/:id - Shows a set
-* POST /api/sets- Create set
-* PATCH /api/sets/:id - Edit a set
-* DELETE /api/sets/:id - Delete a set
-
-## Card
-* GET /api/card- Shows card
-* GET /api/card/:id - Shows a card
-* POST /api/card- Create card
-* PATCH /api/card/:id - Edit a card
-* DELETE /api/card/:id - Delete a card
+## ```cards```
+* ```GET /api/card```- Show all cards
+* ```GET /api/card/:id``` - Shows a card
+* ```POST /api/card``` - Create card
+* ```PATCH /api/card/:id``` - Edit a card
+* ```DELETE /api/card/:id``` - Delete a card
 
 ## Topics
 * GET /topics/:category - Shows all sets related to category
