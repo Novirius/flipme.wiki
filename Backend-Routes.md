@@ -10,25 +10,25 @@
 * DELETE /api/session - log out
 
 ## Folders
-* GET /api/Folders- Shows folders
-* GET /api/Folders/:id - Shows a folder
-* POST /api/Folders- Create folder
-* PATCH /api/Folders/:id - Edit a folder
-* DELETE /api/Folders/:id - Delete a folder
+* GET /api/folders- Shows folders
+* GET /api/folders/:id - Shows a folder
+* POST /api/folders- Create folder
+* PATCH /api/folders/:id - Edit a folder
+* DELETE /api/folders/:id - Delete a folder
 
 ## Sets
-* GET /api/Sets- Shows Sets
-* GET /api/Sets/:id - Shows a set
-* POST /api/Sets- Create set
-* PATCH /api/Sets/:id - Edit a set
-* DELETE /api/Sets/:id - Delete a set
+* GET /api/sets- Shows sets
+* GET /api/sets/:id - Shows a set
+* POST /api/sets- Create set
+* PATCH /api/sets/:id - Edit a set
+* DELETE /api/sets/:id - Delete a set
 
 ## Card
-* GET /api/Card- Shows Card
-* GET /api/Card/:id - Shows a card
-* POST /api/Card- Create card
-* PATCH /api/Card/:id - Edit a card
-* DELETE /api/Card/:id - Delete a card
+* GET /api/card- Shows card
+* GET /api/card/:id - Shows a card
+* POST /api/card- Create card
+* PATCH /api/card/:id - Edit a card
+* DELETE /api/card/:id - Delete a card
 
 ## Topics
 * GET /topics/:category - Shows all sets related to category
