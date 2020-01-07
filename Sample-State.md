@@ -16,7 +16,7 @@
         set: {
             1: {
                 id: 1
-                title: Vocabulary
+                title: English
             }
         }
         card: {
