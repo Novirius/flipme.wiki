@@ -10,8 +10,8 @@ Components to render between NavBar and Footer
 * ```/```
   * ```Splash``` or ```Redirect to /latest```
 * ```/latest```
-  *```Redirect to Splash``` or ```RecentIndex```
-  *```LeftNavBar```
+  * ```Redirect to Splash``` or ```RecentIndex```
+  * ```LeftNavBar```
 * ```/create-set```
   *```AuthModal``` or ```CreateSetForm```
   *```CreateCardForm```
