@@ -32,9 +32,7 @@
 
      }
     ui: {
-        login: false,
-        logout: false,
-        browse: false,
+        modal: null
     }
     errors: {
         session: []
