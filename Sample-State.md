@@ -29,10 +29,12 @@
             id: 5
             name: "Science"
         }
-        subCategory: {
-            id: 5
-            name: "Biology"
-        }
+
+     },
+    ui: {
+        login: false,
+        logout: false,
+        browse: false,
     }
     errors: {
         session: []
