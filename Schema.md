@@ -46,11 +46,13 @@
 |`front`|string|not null|
 |`back`|string|not null|
 |`set_id`|integer|not null, indexed, foreign_key|
+|`author_id`|integer|not null, indexed, foreign_key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 * index on `:set_id`, `:author_id`
 * `set_id` references `sets`
+* `author_id` references `users`
 
 # `sets_joins_folders`
 | column_name| data_type| details|
