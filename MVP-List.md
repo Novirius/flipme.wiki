@@ -4,6 +4,7 @@ FlipMe is a quizlet clone. It is a flashcard application that allows users to cr
 2. ## User Auth
 * Users can sign up, sign in, and log out
 * Users can update account information
+* Users have profile picture
 
 3. ## Folders (2 Days?)
 * Logged in users can create folders
