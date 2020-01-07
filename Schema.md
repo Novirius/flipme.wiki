@@ -1,4 +1,4 @@
-# users
+# `users`
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|integer| not null, primary key|
@@ -12,7 +12,7 @@
 * index on `:username`, `:email`, and `:session_token`
 * uniqueness on `:username`, `email`, `session_token`
 
-# folders
+# `folders`
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|integer| not null, primary key|
@@ -24,7 +24,7 @@
 * index on `:author_id`
 * `author_id` references `users`
 
-# sets
+# `sets`
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|integer| not null, primary key|
@@ -39,7 +39,7 @@
 * `author_id` references `users`
 * `sub_category_id` references `sub_categories`
 
-# cards
+# `cards`
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|integer| not null, primary key|
@@ -52,7 +52,7 @@
 * index on `:set_id`, `:author_id`
 * `set_id` references `sets`
 
-# sets_joins_folders
+# `sets_joins_folders`
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|integer| not null, primary key|
@@ -64,7 +64,7 @@
 * `set_id` references `sets`
 * `folder_id` references `folders`
 
-# categories
+# `categories`
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|integer|not null, primary key|
@@ -75,7 +75,7 @@
 * index on `:name`
 * uniqueness on `:name`
 
-# sub_categories
+# `sub_categories`
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|integer|not null, primary key|
