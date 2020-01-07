@@ -25,16 +25,19 @@
             back: "define word"
             set_id: 1
         }
-
+        category: {
+            id: 5
+            name: "Science"
+        }
+        subCategory: {
+            id: 5
+            name: "Biology"
+        }
     }
     errors: {
         session: []
     }
     session: {
-        currentUser: {
-            id: 1,
-            username: "doggo",
-            email: "doggo123@email.com"
-        }
+        id: 5
     }
 }```
