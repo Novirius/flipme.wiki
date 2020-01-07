@@ -1,7 +1,7 @@
 # users
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
-|id|Integer| not null, primary key|
+|id|integer| not null, primary key|
 |username|string|not null, indexed, unique|
 |email|string|not null, indexed, unique|
 |password_digest|string|not null|
@@ -9,64 +9,79 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* Index on :username, :email, and :session_token
-* Uniqueness on :username, email, session_token
+* index on `:username`, `:email`, and `:session_token`
+* uniqueness on `:username`, `email`, `session_token`
 
 # folders
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
-|id|Integer| not null, primary key|
+|id|integer| not null, primary key|
 |title|string|not null|
 |author_id|integer|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* Index on :author_id
-* author_id references Users
+* index on `:author_id`
+* `author_id` references `users`
 
 # sets
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
-|id|Integer| not null, primary key|
+|id|integer| not null, primary key|
 |title|string|not null|
 |author_id|integer|not null, indexed|
+|sub_category_id|integer|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* Index on :author_id
-* author_id references Users
+* index on `:author_id`
+* index on `:sub_category_id`
+* `author_id` references `users`
+* `sub_category_id` references `sub_categories`
 
 # cards
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
-|id|Integer| not null, primary key|
+|id|integer| not null, primary key|
 |front|string|not null|
 |back|string|not null|
 |set_id|integer|not null, indexed, foreign_key|
-|author_id|integer|not null, indexed, foreign_key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-* Index on :set_id, :author_id
-* author_id references Users
-* set_id references Sets
-
-# reviews
-| column_name| data_type| details|
-| ------------- |:-------------:| -----:|
-|id|Integer| not null, primary key|
-|rating|integer|not null|
-|user_id|integer|not null, indexed, foreign_key|
-|set_id|integer|not null, indexed, foreign_key|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-1. user_id references Users
-2. set_id references Sets
+* index on `:set_id`, `:author_id`
+* `set_id` references `sets`
 
 # sets_joins_folders
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
-|id|Integer| not null, primary key|
-|set_id|Integer|not null, foreign_key|
-|folder_id|Integer|not null, foreign_key|
+|id|integer| not null, primary key|
+|set_id|integer|not null, indexed, foreign_key|
+|folder_id|integer|not null, indexed, foreign_key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* `set_id` references `sets`
+* `folder_id` references `folders`
+
+# categories
+| column_name| data_type| details|
+| ------------- |:-------------:| -----:|
+|id|integer|not null, primary key|
+|name|string|not null, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* index on `:name`
+
+# sub_categories
+| column_name| data_type| details|
+| ------------- |:-------------:| -----:|
+|id|integer|not null, primary key|
+|name|string|not null, indexed|
+|category_id|integer|not null, foreign_key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* `category_id` references `categories`
+* index on `:name`
