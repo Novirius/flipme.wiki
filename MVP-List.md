@@ -40,7 +40,7 @@ FlipMe is a quizlet clone. It is a flashcard application that allows users to cr
 * User can look through categories
 * Clicking on a category shows all sets in that category\
 
-Bonus. ## Search cards (2 Days?)
+8. ## Search cards (Bonus)
 * Users can search cards by name
 * Left navigation lets you pick whether to search by user or by set name
 * Search result shows sets with four sample cards
