@@ -30,7 +30,7 @@
             name: "Science"
         }
 
-     },
+     }
     ui: {
         login: false,
         logout: false,
@@ -42,4 +42,4 @@
     session: {
         id: 5
     }
-}```
+}
