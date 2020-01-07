@@ -1,7 +1,8 @@
 ## Frontend Routes
 * ```Root```
   * ```App```
-    * ```TopNavBar```
+    * ```Modal```
+    * ```TopNav```
     * (Component)
     * ```Footer```
 
@@ -13,26 +14,26 @@ Components to render between NavBar and Footer
   * ```Redirect to Splash``` or ```RecentIndex```
   * ```LeftNavBar```
 * ```/create-set```
-  *```AuthModal``` or ```CreateSetForm```
-  *```CreateCardForm```
+  * ```AuthModal``` or ```CreateSetForm```
+  * ```CreateCardForm```
 * ```/:username```
-  *```LeftNavBar```
-  *```SetIndexByDate```
-  *```SortAndFilter```
+  * ```LeftNavBar```
+  * ```SetIndexByDate```
+  * ```SortAndFilter```
 * ```/:setId/:setTitle```
-  *```LeftStudyNavBar```
-  *```ShowCard```
-  *```ForwardAndBackButton```
-  *```EditBar```
-  *```CardIndex```
+  * ```LeftStudyNavBar```
+  * ```ShowCard```
+  * ```ForwardAndBackButton```
+  * ```EditBar```
+  * ```CardIndex```
 * ```/:setId/edit```
-  *```LeftNavBar```
-  *```SetIndexByDate```
-  *```SortAndFilter```
+  * ```LeftNavBar```
+  * ```SetIndexByDate```
+  * ```SortAndFilter```
 * ```/:setId/learn```
-  *```Left Learn Nav```
-  *```Card```
-  *```Answer boxes```
-*```/:setId/write```
-  *```LeftStatsTracker```
-  *```AnswerInputForm```
+  * ```Left Learn Nav```
+  * ```Card```
+  * ```Answer boxes```
+* ```/:setId/write```
+  * ```LeftStatsTracker```
+  * ```AnswerInputForm```
