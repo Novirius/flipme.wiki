@@ -34,7 +34,7 @@ FlipMe is a quizlet clone. It is a flashcard application that allows users to cr
 * Dashboard nav bar on left side shows Folders as well + number of sets/folders
 * Folder shows latest 3 folders
 
-7. ##Production README
+7. ## Production README (0.5 Days?)
 
 8. ## Browse cards (1 Day?)
 * User can look through categories
