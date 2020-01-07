@@ -68,11 +68,12 @@
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |id|integer|not null, primary key|
-|name|string|not null, indexed|
+|name|string|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
 * index on `:name`
+* uniqueness on `:name`
 
 # sub_categories
 | column_name| data_type| details|
