@@ -16,8 +16,8 @@
 * ```DELETE /api/folders/:id``` - Delete a folder
 ### ```sets```
 * ```GET /api/sets```- Shows all sets
-* ```GET /api/sets/:id``` - Shows a set
 * ```POST /api/sets```- Create set
+* ```GET /api/sets/:id``` - Shows a set
 * ```PATCH /api/sets/:id``` - Edit a set
 * ```DELETE /api/sets/:id``` - Delete a set
 
