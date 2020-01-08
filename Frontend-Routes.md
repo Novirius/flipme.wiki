@@ -20,20 +20,20 @@ Components to render between NavBar and Footer
   * ```LeftNavBar```
   * ```SetIndexByDate```
   * ```SortAndFilter```
-* ```/:setId/:setTitle```
+* ```/sets/:setId/:setTitle```
   * ```LeftStudyNavBar```
   * ```ShowCard```
   * ```ForwardAndBackButton```
   * ```EditBar```
   * ```CardIndex```
-* ```/:setId/edit```
+* ```/sets/:setId/edit```
   * ```LeftNavBar```
   * ```SetIndexByDate```
   * ```SortAndFilter```
-* ```/:setId/learn```
+* ```/sets/:setId/learn```
   * ```Left Learn Nav```
   * ```Card```
   * ```Answer boxes```
-* ```/:setId/write```
+* ```/sets/:setId/write```
   * ```LeftStatsTracker```
   * ```AnswerInputForm```
