@@ -23,9 +23,9 @@ Components to render between NavBar and Footer
 * `/:username/folders`
   * ```LeftNavBar```
   *`FoldersIndex`
-* `/:username/folders/:foldername:/sets
-  *`LeftNavBar`
-  *`SetsIndex`
+* `/:username/folders/:foldername:/sets`
+  * `LeftNavBar`
+  * `SetsIndex`
 * ```/sets/:setId/:setTitle```
   * ```LeftStudyNavBar```
   * ```ShowCard```
