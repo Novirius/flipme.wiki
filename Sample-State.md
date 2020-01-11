@@ -37,6 +37,7 @@
     }
     errors: {
         session: []
+        folder: []
     }
     session: {
         id: 5
