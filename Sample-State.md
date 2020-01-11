@@ -11,6 +11,7 @@
             1: {
                 id: 1
                 title: Vocabulary
+                description: My vocab
             }
         },
         set: {
