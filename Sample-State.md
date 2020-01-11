@@ -7,26 +7,26 @@
                 email: "doggo123@email.com"
             }
         },
-        folder: {
+        folders: {
             1: {
                 id: 1
                 title: Vocabulary
                 description: My vocab
             }
         },
-        set: {
+        sets: {
             1: {
                 id: 1
                 title: English
             }
         }
-        card: {
+        cards: {
             id: 1,
             front: "word",
             back: "define word"
             set_id: 1
         }
-        category: {
+        categories: {
             id: 5
             name: "Science"
         }
