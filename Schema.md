@@ -45,7 +45,8 @@
 |`id`|integer| not null, primary key|
 |`front`|string||
 |`back`|string||
-|`image`|string||
+|`front_image`|string||
+|`back_image`|string||
 |`deck_id`|integer|not null, indexed, foreign_key|
 |`author_id`|integer|not null, indexed, foreign_key|
 |`created_at`|datetime|not null|
