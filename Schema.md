@@ -43,8 +43,8 @@
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |`id`|integer| not null, primary key|
-|`front`|string||
-|`back`|string||
+|`front_text`|string||
+|`back_text`|string||
 |`front_image`|string||
 |`back_image`|string||
 |`deck_id`|integer|not null, indexed, foreign_key|
