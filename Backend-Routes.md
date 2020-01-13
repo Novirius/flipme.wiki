@@ -14,12 +14,12 @@
 * ```POST /api/folders``` - Create folder
 * ```PATCH /api/folders/:id``` - Edit a folder
 * ```DELETE /api/folders/:id``` - Delete a folder
-### ```sets```
-* ```GET /api/sets```- Shows all sets
-* ```POST /api/sets```- Create set
-* ```GET /api/sets/:id``` - Shows a set
-* ```PATCH /api/sets/:id``` - Edit a set
-* ```DELETE /api/sets/:id``` - Delete a set
+### ```decks```
+* ```GET /api/decks```- Shows all sets
+* ```POST /api/decks```- Create set
+* ```GET /api/decks/:id``` - Shows a set
+* ```PATCH /api/decks/:id``` - Edit a set
+* ```DELETE /api/decks/:id``` - Delete a set
 
 ## ```cards```
 * ```GET /api/cards```- Show all cards
