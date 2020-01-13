@@ -22,9 +22,9 @@
 * ```DELETE /api/sets/:id``` - Delete a set
 
 ## ```cards```
-* ```GET /api/card```- Show all cards
+* ```GET /api/cards```- Show all cards
 * ```GET /api/card/:id``` - Shows a card
-* ```POST /api/card``` - Create card
+* ```POST /api/cards``` - Create card
 * ```PATCH /api/card/:id``` - Edit a card
 * ```DELETE /api/card/:id``` - Delete a card
 
