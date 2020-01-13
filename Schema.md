@@ -24,7 +24,7 @@
 * index on `:author_id`
 * `author_id` references `users`
 
-# `sets`
+# `decks`
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |`id`|integer| not null, primary key|
@@ -43,27 +43,28 @@
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |`id`|integer| not null, primary key|
-|`front`|string|not null|
-|`back`|string|not null|
-|`set_id`|integer|not null, indexed, foreign_key|
+|`front`|string||
+|`back`|string||
+|`image`|string||
+|`deck_id`|integer|not null, indexed, foreign_key|
 |`author_id`|integer|not null, indexed, foreign_key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* index on `:set_id`, `:author_id`
-* `set_id` references `sets`
+* index on `:deck_id`, `:author_id`
+* `deck_id` references `decks`
 * `author_id` references `users`
 
-# `sets_joins_folders`
+# `decks_joins_folders`
 | column_name| data_type| details|
 | ------------- |:-------------:| -----:|
 |`id`|integer| not null, primary key|
-|`set_id`|integer|not null, indexed, foreign_key|
+|`deck_id`|integer|not null, indexed, foreign_key|
 |`folder_id`|integer|not null, indexed, foreign_key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `set_id` references `sets`
+* `deck_id` references `decks`
 * `folder_id` references `folders`
 
 # `categories`
