@@ -55,6 +55,7 @@
 * index on `:deck_id`, `:author_id`
 * `deck_id` references `decks`
 * `author_id` references `users`
+* not null on `front_text` ^ `back_text`
 
 # `decks_joins_folders`
 | column_name| data_type| details|
