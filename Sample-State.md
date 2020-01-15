@@ -14,10 +14,11 @@
                 description: My vocab
             }
         },
-        sets: {
+        decks: {
             1: {
                 id: 1
                 title: English
+                cardIds: [1,2,3]
             }
         }
         cards: {
